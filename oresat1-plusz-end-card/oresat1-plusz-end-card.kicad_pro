@@ -888,7 +888,7 @@
         "uuid": "f7595184-4323-4ed9-b19e-5e32e3c6e76f"
       }
     ],
-    "used_designators": "#FLG1-2,#GND4-6,#GND9,#GND13-21,#PWR2-19,#PWR204-205,#PWR208-209,#VPD2-6,C3-13,C205-206,D2-7,Q2-8,R2-53,R108,TP2,TP5-10,TP113,U2-8,U204-205",
+    "used_designators": "#FLG1-4,#GND2-27,#PWR2-19,#PWR204-205,#PWR208-209,#VBUS2,#VPD2-6,C2-13,C205-206,CF2,CM2-3,D2-7,FID2-4,HW2-14,J2-7,L2,PCB2,Q2-8,R2-53,R108,TP2-14,TP113,U2-8,U204-205",
     "variants": []
   },
   "sheets": [

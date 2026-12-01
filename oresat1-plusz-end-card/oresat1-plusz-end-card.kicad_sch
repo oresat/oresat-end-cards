@@ -6133,7 +6133,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0300b369-aa2e-414a-a3c9-52f99629e9d7")
-		(property "Reference" "TP101"
+		(property "Reference" "TP2"
 			(at 85.852 112.014 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6226,7 +6226,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "TP101")
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -6489,7 +6489,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "04293008-3e07-40b7-9b07-868aad08a8f1")
-		(property "Reference" "J2"
+		(property "Reference" "J4"
 			(at 242.57 157.734 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6641,7 +6641,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "J2")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -6658,7 +6658,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "06fd0ec4-d30c-4f79-905e-3d95f678ba13")
-		(property "Reference" "TP4"
+		(property "Reference" "TP7"
 			(at 91.44 193.04 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6751,7 +6751,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "TP4")
+					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -6768,7 +6768,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0795f37d-e1f5-48cc-ab01-8a3be26e7bbf")
-		(property "Reference" "#VBUS01"
+		(property "Reference" "#VBUS02"
 			(at 81.28 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -6828,7 +6828,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#VBUS01")
+					(reference "#VBUS02")
 					(unit 1)
 				)
 			)
@@ -6845,7 +6845,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "07b4489a-f082-4008-b1c6-e82631dcfd95")
-		(property "Reference" "#GND0104"
+		(property "Reference" "#GND013"
 			(at 339.09 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -6905,7 +6905,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#GND0104")
+					(reference "#GND013")
 					(unit 1)
 				)
 			)
@@ -6923,7 +6923,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0c6b9e30-45da-4a07-993c-71009a4c2c4f")
-		(property "Reference" "FID3"
+		(property "Reference" "FID4"
 			(at 163.83 245.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7014,7 +7014,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "FID3")
+					(reference "FID4")
 					(unit 1)
 				)
 			)
@@ -7031,7 +7031,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0cc9f9e8-5bbb-4a89-9332-5d6156333b7c")
-		(property "Reference" "PCB1"
+		(property "Reference" "PCB2"
 			(at 205.74 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -7144,7 +7144,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "PCB1")
+					(reference "PCB2")
 					(unit 1)
 				)
 			)
@@ -7161,7 +7161,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "104f36a6-7807-436b-865c-4857382f7f9d")
-		(property "Reference" "J5"
+		(property "Reference" "J7"
 			(at 386.08 158.242 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7313,7 +7313,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "J5")
+					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -7330,7 +7330,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "20986c97-629b-4ca5-9dfb-f62a894477a1")
-		(property "Reference" "J3"
+		(property "Reference" "J5"
 			(at 288.29 158.242 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7482,7 +7482,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "J3")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -7499,7 +7499,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "21c5f26e-c09a-4a8f-9b83-fb665500858e")
-		(property "Reference" "C1"
+		(property "Reference" "C3"
 			(at 102.362 38.608 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7616,7 +7616,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "C1")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -7633,7 +7633,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3d8e8232-ce2a-4153-bf73-636483a09294")
-		(property "Reference" "#GND03"
+		(property "Reference" "#GND05"
 			(at 88.9 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -7693,7 +7693,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#GND03")
+					(reference "#GND05")
 					(unit 1)
 				)
 			)
@@ -7710,7 +7710,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3ed73c68-fafe-4724-a8f7-bcbee0840757")
-		(property "Reference" "#FLG0102"
+		(property "Reference" "#FLG02"
 			(at 81.28 156.845 0)
 			(hide yes)
 			(show_name no)
@@ -7770,7 +7770,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#FLG0102")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -7787,7 +7787,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "41dcb72c-c332-4aff-8464-d1a1b6d3c84a")
-		(property "Reference" "TP104"
+		(property "Reference" "TP5"
 			(at 85.852 119.634 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7880,7 +7880,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "TP104")
+					(reference "TP5")
 					(unit 1)
 				)
 			)
@@ -7897,7 +7897,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "42e71d1f-814c-41c6-a22f-34f25016a818")
-		(property "Reference" "TP102"
+		(property "Reference" "TP3"
 			(at 85.852 114.554 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7990,7 +7990,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "TP102")
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -8007,7 +8007,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "437e85ba-ae7f-4ed0-9fc9-8ac0e7991c2d")
-		(property "Reference" "#GND0105"
+		(property "Reference" "#GND07"
 			(at 99.06 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -8067,7 +8067,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#GND0105")
+					(reference "#GND07")
 					(unit 1)
 				)
 			)
@@ -8084,7 +8084,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "45c89cb2-d4ab-47ac-ab4f-5305922baffb")
-		(property "Reference" "#GND011"
+		(property "Reference" "#GND06"
 			(at 95.25 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -8144,7 +8144,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#GND011")
+					(reference "#GND06")
 					(unit 1)
 				)
 			)
@@ -8162,7 +8162,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4c597b20-0ede-4b61-af08-addfdbd6667e")
-		(property "Reference" "FID1"
+		(property "Reference" "FID2"
 			(at 163.83 234.9499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8253,7 +8253,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "FID1")
+					(reference "FID2")
 					(unit 1)
 				)
 			)
@@ -8270,7 +8270,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "52a8c9dc-c5aa-485c-817d-caad5d80c397")
-		(property "Reference" "L1"
+		(property "Reference" "L2"
 			(at 93.98 31.496 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8387,7 +8387,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "L1")
+					(reference "L2")
 					(unit 1)
 				)
 			)
@@ -8404,7 +8404,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5c9941ee-a5f4-4cba-9811-32ae599b3b72")
-		(property "Reference" "J1"
+		(property "Reference" "J2"
 			(at 60.96 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8635,7 +8635,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "J1")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -8653,7 +8653,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "60f114e9-cb3f-4d50-aca9-ec782b9cdfab")
-		(property "Reference" "HW12"
+		(property "Reference" "HW11"
 			(at 252.73 252.7299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8766,7 +8766,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "HW12")
+					(reference "HW11")
 					(unit 1)
 				)
 			)
@@ -8783,7 +8783,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "75d0297b-d220-4409-9996-75c0516cbde5")
-		(property "Reference" "J4"
+		(property "Reference" "J6"
 			(at 337.82 158.242 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8935,7 +8935,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "J4")
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -9060,7 +9060,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "83a96692-3aac-44ed-869c-147b2fd93ce8")
-		(property "Reference" "#GND0102"
+		(property "Reference" "#GND014"
 			(at 387.35 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -9120,7 +9120,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#GND0102")
+					(reference "#GND014")
 					(unit 1)
 				)
 			)
@@ -9138,7 +9138,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "894b834e-9083-4941-9598-47581cae251d")
-		(property "Reference" "J6"
+		(property "Reference" "J9"
 			(at 97.79 68.8731 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9257,7 +9257,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "J6")
+					(reference "J9")
 					(unit 1)
 				)
 			)
@@ -9274,7 +9274,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8c6aafcb-fafc-4103-ab80-b5e5d2d7405f")
-		(property "Reference" "#GND02"
+		(property "Reference" "#GND08"
 			(at 226.06 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -9334,7 +9334,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#GND02")
+					(reference "#GND08")
 					(unit 1)
 				)
 			)
@@ -9351,7 +9351,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "984cc93b-95b8-4372-92a8-d87e701a9ee9")
-		(property "Reference" "TP3"
+		(property "Reference" "TP6"
 			(at 91.44 185.42 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9444,7 +9444,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "TP3")
+					(reference "TP6")
 					(unit 1)
 				)
 			)
@@ -9461,7 +9461,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9f526287-c0de-4643-8be9-a442157e00ca")
-		(property "Reference" "#GND07"
+		(property "Reference" "#GND010"
 			(at 260.35 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -9521,7 +9521,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#GND07")
+					(reference "#GND010")
 					(unit 1)
 				)
 			)
@@ -9539,7 +9539,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a058e57b-8ea5-49c7-98a9-4f8ba3f627b0")
-		(property "Reference" "HW1"
+		(property "Reference" "HW2"
 			(at 196.85 229.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9630,7 +9630,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "HW1")
+					(reference "HW2")
 					(unit 1)
 				)
 			)
@@ -9648,7 +9648,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a7a4aa37-6c4b-4a1a-a853-96cd77f57974")
-		(property "Reference" "CM1"
+		(property "Reference" "J1"
 			(at 62.23 29.464 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9767,7 +9767,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "CM1")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -9784,7 +9784,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "af826dea-7062-465c-abc6-11aac0bf265f")
-		(property "Reference" "#GND010"
+		(property "Reference" "#GND02"
 			(at 63.5 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -9844,7 +9844,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#GND010")
+					(reference "#GND02")
 					(unit 1)
 				)
 			)
@@ -9862,7 +9862,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b0853c71-6dfc-447d-a2fe-b696d1d0f328")
-		(property "Reference" "HW14"
+		(property "Reference" "HW13"
 			(at 281.94 237.49 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9975,7 +9975,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "HW14")
+					(reference "HW13")
 					(unit 1)
 				)
 			)
@@ -9992,7 +9992,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b4244523-9939-44ac-93b9-17f2e6697783")
-		(property "Reference" "HW10"
+		(property "Reference" "HW9"
 			(at 252.73 237.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10105,7 +10105,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "HW10")
+					(reference "HW9")
 					(unit 1)
 				)
 			)
@@ -10122,7 +10122,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b5d7beea-73b7-4faa-9fb1-988f4324eb6f")
-		(property "Reference" "TP103"
+		(property "Reference" "TP4"
 			(at 85.852 117.094 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10215,7 +10215,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "TP103")
+					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -10233,7 +10233,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b8ae8397-3d9a-4a9e-81c1-53b71ccf9102")
-		(property "Reference" "HW4"
+		(property "Reference" "HW14"
 			(at 281.94 245.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10346,7 +10346,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "HW4")
+					(reference "HW14")
 					(unit 1)
 				)
 			)
@@ -10472,7 +10472,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c8110ae7-3abe-44b1-b4db-1ee63d093864")
-		(property "Reference" "#GND0101"
+		(property "Reference" "#GND09"
 			(at 243.84 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -10532,7 +10532,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#GND0101")
+					(reference "#GND09")
 					(unit 1)
 				)
 			)
@@ -10550,7 +10550,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cb046921-a74f-4669-b7e4-7fed7e4a3ff8")
-		(property "Reference" "HW2"
+		(property "Reference" "HW3"
 			(at 196.85 237.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10641,7 +10641,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "HW2")
+					(reference "HW3")
 					(unit 1)
 				)
 			)
@@ -10659,7 +10659,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cbdbfe57-0d22-463f-bf7c-43207cd3566b")
-		(property "Reference" "HW3"
+		(property "Reference" "HW4"
 			(at 196.85 245.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10750,7 +10750,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "HW3")
+					(reference "HW4")
 					(unit 1)
 				)
 			)
@@ -10767,7 +10767,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cc22be00-b5d2-4eef-b7af-bb03091f8b4b")
-		(property "Reference" "#GND012"
+		(property "Reference" "#GND03"
 			(at 63.5 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -10827,7 +10827,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#GND012")
+					(reference "#GND03")
 					(unit 1)
 				)
 			)
@@ -10845,7 +10845,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d2e56f0a-6105-4d8d-85b6-42bd78f86864")
-		(property "Reference" "HW13"
+		(property "Reference" "HW12"
 			(at 281.94 229.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10958,7 +10958,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "HW13")
+					(reference "HW12")
 					(unit 1)
 				)
 			)
@@ -10976,7 +10976,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d38da605-57f2-425a-afdb-b5c54dad5369")
-		(property "Reference" "FID2"
+		(property "Reference" "FID3"
 			(at 163.83 240.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11067,7 +11067,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "FID2")
+					(reference "FID3")
 					(unit 1)
 				)
 			)
@@ -11084,7 +11084,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "de29f321-5873-41b4-b777-0d301e3f8860")
-		(property "Reference" "TP7"
+		(property "Reference" "TP8"
 			(at 119.38 34.2899 90)
 			(hide yes)
 			(show_name no)
@@ -11146,7 +11146,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "TP7")
+					(reference "TP8")
 					(unit 1)
 				)
 			)
@@ -11163,7 +11163,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e220d965-b2a1-4baf-bb50-c862f5c30e1e")
-		(property "Reference" "#GND08"
+		(property "Reference" "#GND011"
 			(at 273.05 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -11223,7 +11223,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#GND08")
+					(reference "#GND011")
 					(unit 1)
 				)
 			)
@@ -11240,7 +11240,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e6fba4b8-06bc-4acb-9d72-4104c0ed8ab0")
-		(property "Reference" "#GND0103"
+		(property "Reference" "#GND012"
 			(at 289.56 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -11300,7 +11300,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#GND0103")
+					(reference "#GND012")
 					(unit 1)
 				)
 			)
@@ -11317,7 +11317,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eae7c992-c3a0-4fcc-acc3-e4c5a717280c")
-		(property "Reference" "CM2"
+		(property "Reference" "J8"
 			(at 61.976 64.008 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11436,7 +11436,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "CM2")
+					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -11454,7 +11454,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eed515ff-cd1d-4353-9a36-970af40b0d9a")
-		(property "Reference" "HW9"
+		(property "Reference" "HW8"
 			(at 252.73 229.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11567,7 +11567,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "HW9")
+					(reference "HW8")
 					(unit 1)
 				)
 			)
@@ -11584,7 +11584,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f036672b-ee05-4277-87ff-7086ef36c6ff")
-		(property "Reference" "HW11"
+		(property "Reference" "HW10"
 			(at 252.73 245.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11697,7 +11697,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "HW11")
+					(reference "HW10")
 					(unit 1)
 				)
 			)
@@ -11714,7 +11714,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f0eaa954-b01b-4d62-9469-68ee3ee8117f")
-		(property "Reference" "#FLG0101"
+		(property "Reference" "#FLG03"
 			(at 81.28 165.735 0)
 			(hide yes)
 			(show_name no)
@@ -11774,7 +11774,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#FLG0101")
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -11791,19 +11791,19 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f89e01a0-fdfe-4a4f-aea3-72ce815b54b6")
-		(property "Reference" "CF1"
-			(at 266.7 39.37 0)
+		(property "Reference" "J3"
+			(at 271.526 40.894 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.778 1.5113)
+					(size 1.27 1.27)
 				)
 				(justify left bottom)
 			)
 		)
 		(property "Value" "M55-6001242R"
-			(at 266.7 41.91 0)
+			(at 265.684 43.434 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11943,7 +11943,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "CF1")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -11960,7 +11960,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f9540f40-1976-4298-94c6-8750219d63b9")
-		(property "Reference" "#GND01"
+		(property "Reference" "#GND04"
 			(at 81.28 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -12020,7 +12020,7 @@
 		(instances
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#GND01")
+					(reference "#GND04")
 					(unit 1)
 				)
 			)
