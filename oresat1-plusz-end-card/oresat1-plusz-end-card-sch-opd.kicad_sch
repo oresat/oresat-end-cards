@@ -6,7 +6,7 @@
 	(paper "B")
 	(title_block
 		(title "OreSat1 +Z End Card")
-		(date "2026-11-27")
+		(date "2026-12-01")
 		(rev "v1.3")
 		(company "Portland State Aerospace Society")
 	)
@@ -3652,6 +3652,16 @@
 		)
 		(uuid "b38b4420-6751-4d0f-9968-b091a2588600")
 	)
+	(text "This design should be tolerant to any single \ncomponent having a short across two of its \nleads or one or more open leads. \"Tolerant\"\nmeans it wil turn on when commanded and\nwon't turn on unless it's commanded."
+		(exclude_from_sim no)
+		(at 240.03 56.896 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c2e20bc5-e509-449d-bd26-d0f2b7f154bc")
+	)
 	(text "+X Solar Module \nUART switch"
 		(exclude_from_sim no)
 		(at 196.088 243.078 0)
@@ -3788,6 +3798,12 @@
 		(uuid "16679a64-40e5-4472-b975-19055841c192")
 	)
 	(junction
+		(at 210.82 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "194bdd66-64e7-4d2b-83ab-c821fb8ee214")
+	)
+	(junction
 		(at 134.62 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3836,7 +3852,7 @@
 		(uuid "300d3059-5fef-4ecb-b448-ad5ca11a9e61")
 	)
 	(junction
-		(at 208.28 104.14)
+		(at 210.82 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "31b4826a-6300-424e-8fac-7d5b10268c6a")
@@ -3858,6 +3874,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3e14b4e8-f291-41ac-a626-38761e7674e8")
+	)
+	(junction
+		(at 198.12 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "47d5d3c0-d241-4e66-8790-ed25ad18cc11")
 	)
 	(junction
 		(at 346.71 48.26)
@@ -3894,12 +3916,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "57851b21-8c2c-41f1-9d4e-3c2392647146")
-	)
-	(junction
-		(at 205.74 120.65)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5a6751db-55c0-40a7-9ff0-7bc4b89f3064")
 	)
 	(junction
 		(at 93.98 134.62)
@@ -3992,6 +4008,12 @@
 		(uuid "89826fd5-e850-4c02-be30-c49285eb977b")
 	)
 	(junction
+		(at 210.82 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "899132c6-61d3-4cab-a7e3-0c4c32800c65")
+	)
+	(junction
 		(at 250.19 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4070,7 +4092,7 @@
 		(uuid "b9669846-d5ff-4f92-abdc-432ac9720c19")
 	)
 	(junction
-		(at 203.2 110.49)
+		(at 198.12 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bbc880cc-56a1-453e-bcb8-5f25191ca5e3")
@@ -4086,6 +4108,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bf1f7cbc-edb8-40fb-9ce2-27276468f30c")
+	)
+	(junction
+		(at 198.12 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ce508b6a-d6f3-42cd-ade5-1ac86415cbd6")
 	)
 	(junction
 		(at 87.63 62.23)
@@ -4245,16 +4273,6 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 121.92) (xy 205.74 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "05c18060-3c60-438a-9b23-24eddcb148cf")
-	)
-	(wire
-		(pts
 			(xy 284.48 215.9) (xy 284.48 205.74)
 		)
 		(stroke
@@ -4335,6 +4353,16 @@
 	)
 	(wire
 		(pts
+			(xy 201.93 127) (xy 201.93 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d1d3c1b-97c2-45c7-b01c-c6c8be5960f8")
+	)
+	(wire
+		(pts
 			(xy 72.39 34.29) (xy 72.39 35.56)
 		)
 		(stroke
@@ -4362,6 +4390,26 @@
 			(type default)
 		)
 		(uuid "0e99cd23-c4d2-4391-8fa3-b88e42128bd5")
+	)
+	(wire
+		(pts
+			(xy 198.12 128.27) (xy 198.12 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0eb2a5fa-a2dc-46da-b8aa-063e0dbbe9e2")
+	)
+	(wire
+		(pts
+			(xy 207.01 119.38) (xy 207.01 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fa6e17d-bac9-4770-85cd-5e039f0dded1")
 	)
 	(wire
 		(pts
@@ -4495,6 +4543,16 @@
 	)
 	(wire
 		(pts
+			(xy 210.82 128.27) (xy 214.63 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "199f91a9-b211-4708-9c2d-2e80be021ac0")
+	)
+	(wire
+		(pts
 			(xy 93.98 135.89) (xy 93.98 134.62)
 		)
 		(stroke
@@ -4582,6 +4640,26 @@
 			(type default)
 		)
 		(uuid "1d20e3b5-971d-4395-a4f5-dedbf772188a")
+	)
+	(wire
+		(pts
+			(xy 198.12 128.27) (xy 201.93 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e024deb-2b8b-47f4-a4dd-ccb5c3b8cbf2")
+	)
+	(wire
+		(pts
+			(xy 207.01 113.03) (xy 207.01 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e5ae1b1-997f-4f29-bc38-0987934f8589")
 	)
 	(wire
 		(pts
@@ -4945,13 +5023,13 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 120.65) (xy 205.74 120.65)
+			(xy 214.63 127) (xy 214.63 128.27)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3e38dfb5-8fae-4de9-bebb-7c1bd1a5f23a")
+		(uuid "3d361fd9-1819-4489-ac80-fc6714cdb7da")
 	)
 	(wire
 		(pts
@@ -4972,6 +5050,16 @@
 			(type default)
 		)
 		(uuid "3f6c65d5-f470-41b9-9931-2b636fc5c053")
+	)
+	(wire
+		(pts
+			(xy 207.01 128.27) (xy 207.01 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40666a63-1513-4aa3-bb21-77a4f7cd0e0a")
 	)
 	(wire
 		(pts
@@ -5022,16 +5110,6 @@
 			(type solid)
 		)
 		(uuid "447a3c10-b9ec-41e9-9f7c-5d6b148e0145")
-	)
-	(wire
-		(pts
-			(xy 208.28 104.14) (xy 222.25 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "453b89c2-9df4-43ef-a5c2-b822a93f8344")
 	)
 	(wire
 		(pts
@@ -5295,7 +5373,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 104.14) (xy 208.28 114.3)
+			(xy 210.82 104.14) (xy 210.82 113.03)
 		)
 		(stroke
 			(width 0)
@@ -5525,6 +5603,16 @@
 	)
 	(wire
 		(pts
+			(xy 214.63 119.38) (xy 214.63 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "658b4234-e62c-4c79-ba50-66fccd4aaaf1")
+	)
+	(wire
+		(pts
 			(xy 93.98 166.37) (xy 93.98 175.26)
 		)
 		(stroke
@@ -5645,6 +5733,16 @@
 	)
 	(wire
 		(pts
+			(xy 207.01 113.03) (xy 214.63 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ef1d7e1-7cd6-4fe1-af95-4f76194fab9a")
+	)
+	(wire
+		(pts
 			(xy 134.62 67.31) (xy 134.62 72.39)
 		)
 		(stroke
@@ -5735,6 +5833,16 @@
 	)
 	(wire
 		(pts
+			(xy 194.31 119.38) (xy 194.31 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72e1d1b6-b7cc-491e-8315-f3ce831e6a48")
+	)
+	(wire
+		(pts
 			(xy 342.9 213.36) (xy 339.09 213.36)
 		)
 		(stroke
@@ -5795,6 +5903,16 @@
 	)
 	(wire
 		(pts
+			(xy 194.31 127) (xy 194.31 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "797b13ae-3a44-4407-88fe-e86edbaf6c0c")
+	)
+	(wire
+		(pts
 			(xy 341.63 205.74) (xy 342.9 205.74)
 		)
 		(stroke
@@ -5842,16 +5960,6 @@
 			(type default)
 		)
 		(uuid "80fc6b2b-714e-477c-b184-238070af54f0")
-	)
-	(wire
-		(pts
-			(xy 203.2 119.38) (xy 203.2 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "81d9b36d-c62a-4bde-8ca7-a0623122fd16")
 	)
 	(wire
 		(pts
@@ -5942,6 +6050,16 @@
 			(type default)
 		)
 		(uuid "858321d7-0083-4aa4-b8e5-0476b04fbf68")
+	)
+	(wire
+		(pts
+			(xy 201.93 113.03) (xy 201.93 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "869cdaeb-f38e-4e32-a9cd-25f888b6fa8f")
 	)
 	(wire
 		(pts
@@ -6265,6 +6383,26 @@
 	)
 	(wire
 		(pts
+			(xy 201.93 119.38) (xy 201.93 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5d46089-1828-4337-9c3b-3cb5f3716e88")
+	)
+	(wire
+		(pts
+			(xy 210.82 128.27) (xy 210.82 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5e1db75-2955-44a1-8fdb-8546475fa988")
+	)
+	(wire
+		(pts
 			(xy 346.71 33.02) (xy 346.71 48.26)
 		)
 		(stroke
@@ -6315,7 +6453,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 110.49) (xy 203.2 110.49)
+			(xy 181.61 110.49) (xy 222.25 110.49)
 		)
 		(stroke
 			(width 0)
@@ -6372,16 +6510,6 @@
 			(type solid)
 		)
 		(uuid "ac357a33-3f28-4dd2-aab0-bc9873a18744")
-	)
-	(wire
-		(pts
-			(xy 208.28 120.65) (xy 208.28 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ac85a4cb-7929-425d-94be-f7472277fd20")
 	)
 	(wire
 		(pts
@@ -6655,6 +6783,16 @@
 	)
 	(wire
 		(pts
+			(xy 194.31 113.03) (xy 201.93 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c16e06aa-47d2-46bd-98ca-f30a30138722")
+	)
+	(wire
+		(pts
 			(xy 293.37 25.4) (xy 293.37 27.94)
 		)
 		(stroke
@@ -6732,16 +6870,6 @@
 			(type solid)
 		)
 		(uuid "c6acd859-de17-4f24-a18d-7f666fec0a59")
-	)
-	(wire
-		(pts
-			(xy 203.2 110.49) (xy 222.25 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c9628311-6a16-43ae-b136-144342c8c5cc")
 	)
 	(wire
 		(pts
@@ -6882,16 +7010,6 @@
 			(type default)
 		)
 		(uuid "d528d5b6-2bac-4d29-ba2c-ea81d4f94cad")
-	)
-	(wire
-		(pts
-			(xy 205.74 120.65) (xy 208.28 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d57481f7-7d52-438a-b232-5138c44c25c0")
 	)
 	(wire
 		(pts
@@ -7045,6 +7163,16 @@
 	)
 	(wire
 		(pts
+			(xy 207.01 128.27) (xy 210.82 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e118c04c-5110-46e9-845c-48ee2e6e0cfe")
+	)
+	(wire
+		(pts
 			(xy 87.63 152.4) (xy 133.35 152.4)
 		)
 		(stroke
@@ -7195,6 +7323,16 @@
 	)
 	(wire
 		(pts
+			(xy 214.63 113.03) (xy 214.63 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee3c80c1-ba91-42fe-bceb-412a77eb8837")
+	)
+	(wire
+		(pts
 			(xy 123.19 173.99) (xy 123.19 175.26)
 		)
 		(stroke
@@ -7245,6 +7383,16 @@
 	)
 	(wire
 		(pts
+			(xy 194.31 128.27) (xy 198.12 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2f6ac1c-8732-43d9-8077-963b658d15d5")
+	)
+	(wire
+		(pts
 			(xy 87.63 34.29) (xy 87.63 35.56)
 		)
 		(stroke
@@ -7275,6 +7423,16 @@
 	)
 	(wire
 		(pts
+			(xy 194.31 114.3) (xy 194.31 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4ab0598-008c-450a-ae32-6677f550ff27")
+	)
+	(wire
+		(pts
 			(xy 95.25 44.45) (xy 91.44 44.45)
 		)
 		(stroke
@@ -7285,7 +7443,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 110.49) (xy 203.2 114.3)
+			(xy 198.12 110.49) (xy 198.12 113.03)
 		)
 		(stroke
 			(width 0)
@@ -7355,7 +7513,7 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 104.14) (xy 208.28 104.14)
+			(xy 184.15 104.14) (xy 222.25 104.14)
 		)
 		(stroke
 			(width 0)
@@ -7649,7 +7807,7 @@
 		(uuid "b6892dc0-1be4-432f-b3f6-b9813ce62909")
 	)
 	(label "FIRE_HELICAL_2"
-		(at 185.42 110.49 0)
+		(at 182.88 110.49 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9765,6 +9923,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 210.82 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1e591033-7e5d-411e-aa9a-31bc40c80bae")
+		(property "Reference" "#PWR019"
+			(at 210.82 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 210.82 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 210.82 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210.82 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 210.82 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "80d77f2c-e220-4480-9b6d-f24248948234")
+		)
+		(instances
+			(project "oresat1-plusz-end-card"
+				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f/00d1c146-41ee-47bc-806e-4a57139ad2b4"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small_US")
 		(at 226.06 104.14 270)
 		(unit 1)
@@ -11144,6 +11379,143 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 214.63 116.84 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "456cc167-50b3-4fba-a5cd-f3af4a93e305")
+		(property "Reference" "R52"
+			(at 215.9 115.824 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 215.9 118.364 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "oresat-passives:0603-C-NOSILK"
+			(at 214.63 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCF_RMCP.pdf"
+			(at 214.63 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10 kOhms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Automotive AEC-Q200 Thick Film"
+			(at 214.63 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DPN" "RMCF0603FT10K0CT-ND"
+			(at 214.63 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFR" "Stackpole Electronics Inc"
+			(at 214.63 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT10K0"
+			(at 214.63 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIS" "DigiKey"
+			(at 214.63 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value_1" ""
+			(at 214.63 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "df9963c9-9434-43d9-8e80-1fac97e643ba")
+		)
+		(pin "2"
+			(uuid "1cc07462-8041-4e69-b898-5054ee37fb66")
+		)
+		(instances
+			(project "oresat1-plusz-end-card"
+				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f/00d1c146-41ee-47bc-806e-4a57139ad2b4"
+					(reference "R52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "oresat-power:VPD")
 		(at 113.03 123.19 0)
 		(unit 1)
@@ -12192,8 +12564,144 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 201.93 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "549204f2-fb4f-44bc-99f1-8a4521a51967")
+		(property "Reference" "R50"
+			(at 200.66 123.444 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 200.66 125.984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "oresat-passives:0603-C-NOSILK"
+			(at 201.93 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCF_RMCP.pdf"
+			(at 201.93 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10 kOhms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Automotive AEC-Q200 Thick Film"
+			(at 201.93 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DPN" "RMCF0603FT10K0CT-ND"
+			(at 201.93 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFR" "Stackpole Electronics Inc"
+			(at 201.93 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT10K0"
+			(at 201.93 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIS" "DigiKey"
+			(at 201.93 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value_1" ""
+			(at 201.93 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7c139960-b8d2-4d74-aedf-30aa93ddad2f")
+		)
+		(pin "2"
+			(uuid "88c95a5f-6bfd-4009-88bb-77ea5922de54")
+		)
+		(instances
+			(project "oresat1-plusz-end-card"
+				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f/00d1c146-41ee-47bc-806e-4a57139ad2b4"
+					(reference "R50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
-		(at 205.74 121.92 0)
+		(at 198.12 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12203,7 +12711,7 @@
 		(dnp no)
 		(uuid "565d9739-4bb9-4724-a3ae-65b87f719fa0")
 		(property "Reference" "#PWR04"
-			(at 205.74 128.27 0)
+			(at 198.12 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12214,7 +12722,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 205.74 125.73 0)
+			(at 198.12 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12224,7 +12732,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 205.74 121.92 0)
+			(at 198.12 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12235,7 +12743,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 121.92 0)
+			(at 198.12 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12246,7 +12754,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 205.74 121.92 0)
+			(at 198.12 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14956,6 +15464,143 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
+		(at 214.63 124.46 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8f984c2e-fcf1-4f40-8bde-75430ca61a7b")
+		(property "Reference" "R53"
+			(at 215.9 123.444 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 215.9 125.984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "oresat-passives:0603-C-NOSILK"
+			(at 214.63 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCF_RMCP.pdf"
+			(at 214.63 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10 kOhms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Automotive AEC-Q200 Thick Film"
+			(at 214.63 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DPN" "RMCF0603FT10K0CT-ND"
+			(at 214.63 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFR" "Stackpole Electronics Inc"
+			(at 214.63 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT10K0"
+			(at 214.63 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIS" "DigiKey"
+			(at 214.63 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value_1" ""
+			(at 214.63 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7fdf3bd7-6ab1-40fa-aff8-9b8f0d7eac3b")
+		)
+		(pin "2"
+			(uuid "8b2711e8-f65e-420f-922f-c0739f991f51")
+		)
+		(instances
+			(project "oresat1-plusz-end-card"
+				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f/00d1c146-41ee-47bc-806e-4a57139ad2b4"
+					(reference "R53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
 		(at 355.6 30.48 0)
 		(unit 1)
 		(body_style 1)
@@ -16716,6 +17361,143 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 207.01 124.46 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ac1ba9c3-1ebc-40c8-ae68-4a36c2d5f9a4")
+		(property "Reference" "R51"
+			(at 208.28 123.444 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 208.28 125.984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "oresat-passives:0603-C-NOSILK"
+			(at 207.01 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCF_RMCP.pdf"
+			(at 207.01 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10 kOhms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Automotive AEC-Q200 Thick Film"
+			(at 207.01 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DPN" "RMCF0603FT10K0CT-ND"
+			(at 207.01 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFR" "Stackpole Electronics Inc"
+			(at 207.01 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT10K0"
+			(at 207.01 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIS" "DigiKey"
+			(at 207.01 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value_1" ""
+			(at 207.01 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "310df0bb-cd36-4c4d-bef7-e825f0c19060")
+		)
+		(pin "2"
+			(uuid "be0e5d15-2cf9-4ca4-969f-10e920a767c2")
+		)
+		(instances
+			(project "oresat1-plusz-end-card"
+				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f/00d1c146-41ee-47bc-806e-4a57139ad2b4"
+					(reference "R51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_US")
 		(at 87.63 49.53 0)
 		(unit 1)
@@ -16925,6 +17707,142 @@
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f/00d1c146-41ee-47bc-806e-4a57139ad2b4"
 					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 194.31 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b1448552-3323-4440-afc5-f4f38c85cdf9")
+		(property "Reference" "R49"
+			(at 193.04 123.444 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 193.04 125.984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "oresat-passives:0603-C-NOSILK"
+			(at 194.31 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCF_RMCP.pdf"
+			(at 194.31 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10 kOhms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Automotive AEC-Q200 Thick Film"
+			(at 194.31 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DPN" "RMCF0603FT10K0CT-ND"
+			(at 194.31 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFR" "Stackpole Electronics Inc"
+			(at 194.31 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT10K0"
+			(at 194.31 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIS" "DigiKey"
+			(at 194.31 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value_1" ""
+			(at 194.31 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "391d6db5-e962-48e0-9302-956bf2e8bb44")
+		)
+		(pin "2"
+			(uuid "a30e3606-1171-4403-a7d7-edaa1e4e942a")
+		)
+		(instances
+			(project "oresat1-plusz-end-card"
+				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f/00d1c146-41ee-47bc-806e-4a57139ad2b4"
+					(reference "R49")
 					(unit 1)
 				)
 			)
@@ -17345,7 +18263,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 208.28 116.84 0)
+		(at 207.01 116.84 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -17356,7 +18274,7 @@
 		(dnp no)
 		(uuid "b5da90a4-d85e-4b07-aafc-85e333c934e6")
 		(property "Reference" "R25"
-			(at 209.55 115.824 0)
+			(at 208.28 115.824 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17367,7 +18285,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 209.55 118.364 0)
+			(at 208.28 118.364 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17378,7 +18296,7 @@
 			)
 		)
 		(property "Footprint" "oresat-passives:0603-C-NOSILK"
-			(at 208.28 116.84 0)
+			(at 207.01 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17389,7 +18307,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCF_RMCP.pdf"
-			(at 208.28 116.84 0)
+			(at 207.01 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17400,7 +18318,7 @@
 			)
 		)
 		(property "Description" "10 kOhms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Automotive AEC-Q200 Thick Film"
-			(at 208.28 116.84 0)
+			(at 207.01 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17411,7 +18329,7 @@
 			)
 		)
 		(property "DPN" "RMCF0603FT10K0CT-ND"
-			(at 208.28 116.84 0)
+			(at 207.01 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17422,7 +18340,7 @@
 			)
 		)
 		(property "MFR" "Stackpole Electronics Inc"
-			(at 208.28 116.84 0)
+			(at 207.01 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17433,7 +18351,7 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT10K0"
-			(at 208.28 116.84 0)
+			(at 207.01 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17444,7 +18362,7 @@
 			)
 		)
 		(property "DIS" "DigiKey"
-			(at 208.28 116.84 0)
+			(at 207.01 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17455,7 +18373,7 @@
 			)
 		)
 		(property "Value_1" ""
-			(at 208.28 116.84 0)
+			(at 207.01 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18207,7 +19125,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 203.2 116.84 0)
+		(at 201.93 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18217,7 +19135,7 @@
 		(dnp no)
 		(uuid "bff25fdc-9ff2-42ed-9459-1d33315d8388")
 		(property "Reference" "R24"
-			(at 201.93 115.824 0)
+			(at 200.66 115.824 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18228,7 +19146,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 201.93 118.364 0)
+			(at 200.66 118.364 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18239,7 +19157,7 @@
 			)
 		)
 		(property "Footprint" "oresat-passives:0603-C-NOSILK"
-			(at 203.2 116.84 0)
+			(at 201.93 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18250,7 +19168,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCF_RMCP.pdf"
-			(at 203.2 116.84 0)
+			(at 201.93 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18261,7 +19179,7 @@
 			)
 		)
 		(property "Description" "10 kOhms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Automotive AEC-Q200 Thick Film"
-			(at 203.2 116.84 0)
+			(at 201.93 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18272,7 +19190,7 @@
 			)
 		)
 		(property "DPN" "RMCF0603FT10K0CT-ND"
-			(at 203.2 116.84 0)
+			(at 201.93 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18283,7 +19201,7 @@
 			)
 		)
 		(property "MFR" "Stackpole Electronics Inc"
-			(at 203.2 116.84 0)
+			(at 201.93 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18294,7 +19212,7 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT10K0"
-			(at 203.2 116.84 0)
+			(at 201.93 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18305,7 +19223,7 @@
 			)
 		)
 		(property "DIS" "DigiKey"
-			(at 203.2 116.84 0)
+			(at 201.93 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18316,7 +19234,7 @@
 			)
 		)
 		(property "Value_1" ""
-			(at 203.2 116.84 0)
+			(at 201.93 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19620,6 +20538,142 @@
 			(project "oresat1-plusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f/00d1c146-41ee-47bc-806e-4a57139ad2b4"
 					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 194.31 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d42bc09e-299e-48a2-a6c9-475a08a0d306")
+		(property "Reference" "R48"
+			(at 193.04 115.824 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 193.04 118.364 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "oresat-passives:0603-C-NOSILK"
+			(at 194.31 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCF_RMCP.pdf"
+			(at 194.31 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10 kOhms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Automotive AEC-Q200 Thick Film"
+			(at 194.31 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DPN" "RMCF0603FT10K0CT-ND"
+			(at 194.31 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFR" "Stackpole Electronics Inc"
+			(at 194.31 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT10K0"
+			(at 194.31 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIS" "DigiKey"
+			(at 194.31 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value_1" ""
+			(at 194.31 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f275980e-051b-4779-a19f-86cb607f1b83")
+		)
+		(pin "2"
+			(uuid "d03f82d0-a12f-486c-bb3a-888e516631a1")
+		)
+		(instances
+			(project "oresat1-plusz-end-card"
+				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f/00d1c146-41ee-47bc-806e-4a57139ad2b4"
+					(reference "R48")
 					(unit 1)
 				)
 			)

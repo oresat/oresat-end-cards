@@ -18,15 +18,15 @@ urlcolor: blue
 
 ## Board Description
 
-The +Z End Card fits in the very "top" slot (Slot #1) in the OreSat backplane. It's special because it hosts whatever antenna is on the +Z face, and also interfaces with the solar modules on the +Z "U" of the CubeSat. The +Z End Card:
+The OreSat1 +Z End Card fits in the very "top" slot (Slot #1) in the OreSat backplane. It's special because it hosts whatever antenna is on the +Z face, and also interfaces with the solar modules on the +Z "U" of the CubeSat. This +Z End Card:
 
 - Connects to the backplane with a main connector and two RF SMPM connectors
 - Connects four +Z solar modules to the backplane
 - Mounts and matches to the S band helical antenna
 - Routes an SMPM connector to a U.FL connector to jump up to the +Z End Cap's S band patch antenna
-- Has an OPD circuit to control:
-   - Deploying the helical antenna
-   - Switching C3-UART to any of the +Z solar modules
+- Has an OPD circuit to:
+   - Deploy the helical antenna
+   - Switch C3-UART to any of the +Z solar modules
 
 ## Documentation Links
 
@@ -63,7 +63,7 @@ The +Z End Card fits in the very "top" slot (Slot #1) in the OreSat backplane. I
 
 - 4 layer board
 - Bounding box is 99.8 x 94.6 mm (3.93 x 3.72 in)
-- Board thickness is 1.59 mm (0.063 inch)
+- Board thickness is ~ 1.6 mm (~ 0.063 in)
 - **Important:** See Materials and Stack Up sections below
 
 ## Board Requirements
@@ -107,16 +107,10 @@ The +Z End Card fits in the very "top" slot (Slot #1) in the OreSat backplane. I
 
 ## Stack Up
 
-| Layer         | Thickness           | Notes                                        |
-|---------------|---------------------|----------------------------------------------|
-| Top Copper    | 0.043 mm /  1.7 mil |  Layer 1 foil, 1 oz Cu after plating         |
-| prepreg       | 0.200 mm /  7.9 mil |  Prepreg - Isola FR408HR 2113                |
-| Layer 2       | 0.018 mm /  0.7 mil |  Layer 2 foil, 0.5 oz Cu                     |
-| Core          | 0.991 mm /   39 mil |  Core Isola FR408HR                          |
-| Layer 3       | 0.018 mm /  0.7 mil |  Layer 3 foil, 0.5 oz Cu                     |
-| prepreg       | 0.200 mm /  7.9 mil |  Prepreg - Isola FR408HR 2113                |
-| Bottom Copper | 0.043 mm /  1.7 mil |  Layer 4 foil, 1 oz copper after plating     |
-| **Total Stackup** | **1.588 mm / 62.5 mil** |                                      |
+This four layer stackup is equivalent to the OSH Park Four Layer stackup described:
+
+- [Text](https://docs.oshpark.com/services/four-layer/)
+- [Drawing](https://docs.oshpark.com/resources/four-layer-stackup.png)
 
 ## Array / Panel Information
 

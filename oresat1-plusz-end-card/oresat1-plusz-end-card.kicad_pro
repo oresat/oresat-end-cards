@@ -103,11 +103,11 @@
           ""
         ],
         [
-          "silk_edge_clearance|116623000|57700000|778256d1-761f-4aef-969f-047951d4b9b8|e7031f8d-a5c0-4345-808d-90e8bd6a91e8",
+          "silk_edge_clearance|116623000|57679800|778256d1-761f-4aef-969f-047951d4b9b8|de91ca36-8558-472b-863f-b4389268697a",
           ""
         ],
         [
-          "silk_edge_clearance|130267950|57700000|ae0b63aa-d260-4e9b-9d67-7e14b3a85967|de91ca36-8558-472b-863f-b4389268697a",
+          "silk_edge_clearance|116623000|57700000|778256d1-761f-4aef-969f-047951d4b9b8|e7031f8d-a5c0-4345-808d-90e8bd6a91e8",
           ""
         ],
         [
@@ -385,19 +385,7 @@
   "erc": {
     "erc_exclusions": [
       [
-        "same_local_global_label|2679700|469900|b2587d74-b980-4ad4-984a-e9a1bcdd5c7a|4f545d55-8f15-4a10-a8ff-295cd5cea848|/f7595184-4323-4ed9-b19e-5e32e3c6e76f/00d1c146-41ee-47bc-806e-4a57139ad2b4|/f7595184-4323-4ed9-b19e-5e32e3c6e76f/00d1c146-41ee-47bc-806e-4a57139ad2b4|/f7595184-4323-4ed9-b19e-5e32e3c6e76f",
-        ""
-      ],
-      [
-        "same_local_global_label|3302000|228600|b2587d74-b980-4ad4-984a-e9a1bcdd5c7a|4f545d55-8f15-4a10-a8ff-295cd5cea848|/f7595184-4323-4ed9-b19e-5e32e3c6e76f/00d1c146-41ee-47bc-806e-4a57139ad2b4|/f7595184-4323-4ed9-b19e-5e32e3c6e76f/00d1c146-41ee-47bc-806e-4a57139ad2b4|/f7595184-4323-4ed9-b19e-5e32e3c6e76f",
-        ""
-      ],
-      [
         "same_local_global_label|3314700|228600|b2587d74-b980-4ad4-984a-e9a1bcdd5c7a|4f545d55-8f15-4a10-a8ff-295cd5cea848|/f7595184-4323-4ed9-b19e-5e32e3c6e76f/00d1c146-41ee-47bc-806e-4a57139ad2b4|/f7595184-4323-4ed9-b19e-5e32e3c6e76f/00d1c146-41ee-47bc-806e-4a57139ad2b4|/f7595184-4323-4ed9-b19e-5e32e3c6e76f",
-        ""
-      ],
-      [
-        "single_global_label|1143000|355600|d8250ca9-043f-4010-a527-890e8d2079d4|00000000-0000-0000-0000-000000000000|/f7595184-4323-4ed9-b19e-5e32e3c6e76f|/f7595184-4323-4ed9-b19e-5e32e3c6e76f|",
         ""
       ]
     ],
@@ -900,7 +888,7 @@
         "uuid": "f7595184-4323-4ed9-b19e-5e32e3c6e76f"
       }
     ],
-    "used_designators": "#FLG1-2,#GND4-6,#GND9,#GND13-21,#PWR2-18,#PWR204-205,#PWR208-209,#VPD2-6,C3-13,C205-206,D2-7,Q2-8,R2-48,R108,TP2,TP5-10,TP113,U2-8,U204-205",
+    "used_designators": "#FLG1-2,#GND4-6,#GND9,#GND13-21,#PWR2-19,#PWR204-205,#PWR208-209,#VPD2-6,C3-13,C205-206,D2-7,Q2-8,R2-53,R108,TP2,TP5-10,TP113,U2-8,U204-205",
     "variants": []
   },
   "sheets": [
