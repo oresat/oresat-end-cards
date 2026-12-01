@@ -8349,7 +8349,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TS5A21366"
+		(property "Value" "TS5A21366DCUR"
 			(at 360.934 224.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10175,7 +10175,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "100 kOhms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Automotive AEC-Q200 Thick Film"
 			(at 226.06 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -10186,7 +10186,7 @@
 				)
 			)
 		)
-		(property "DPN" ""
+		(property "DPN" "RMCF0603FT100KCT-ND"
 			(at 226.06 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -10197,7 +10197,7 @@
 				)
 			)
 		)
-		(property "MFR" "Stackpole Electronics Inc"
+		(property "MFR" "Stackpole Electronics"
 			(at 226.06 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -10208,7 +10208,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RMCF0603FT100K"
 			(at 226.06 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -11429,7 +11429,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "100 kOhms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Automotive AEC-Q200 Thick Film"
 			(at 226.06 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -11440,7 +11440,7 @@
 				)
 			)
 		)
-		(property "DPN" ""
+		(property "DPN" "RMCF0603FT100KCT-ND"
 			(at 226.06 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -11451,7 +11451,7 @@
 				)
 			)
 		)
-		(property "MFR" "Stackpole Electronics Inc"
+		(property "MFR" "Stackpole Electronics"
 			(at 226.06 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -11462,7 +11462,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RMCF0603FT100K"
 			(at 226.06 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -14166,7 +14166,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TS5A21366"
+		(property "Value" "TS5A21366DCUR"
 			(at 251.714 224.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15435,7 +15435,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "100 kOhms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Automotive AEC-Q200 Thick Film"
 			(at 226.06 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -15446,7 +15446,7 @@
 				)
 			)
 		)
-		(property "DPN" ""
+		(property "DPN" "RMCF0603FT100KCT-ND"
 			(at 226.06 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -15457,7 +15457,7 @@
 				)
 			)
 		)
-		(property "MFR" "Stackpole Electronics Inc"
+		(property "MFR" "Stackpole Electronics"
 			(at 226.06 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -15468,7 +15468,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RMCF0603FT100K"
 			(at 226.06 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -20264,7 +20264,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TS5A21366"
+		(property "Value" "TS5A21366DCUR"
 			(at 303.784 224.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21022,7 +21022,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "100 kOhms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Automotive AEC-Q200 Thick Film"
 			(at 226.06 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -21033,7 +21033,7 @@
 				)
 			)
 		)
-		(property "DPN" ""
+		(property "DPN" "RMCF0603FT100KCT-ND"
 			(at 226.06 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -21044,7 +21044,7 @@
 				)
 			)
 		)
-		(property "MFR" "Stackpole Electronics Inc"
+		(property "MFR" "Stackpole Electronics"
 			(at 226.06 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -21055,7 +21055,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RMCF0603FT100K"
 			(at 226.06 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -21698,7 +21698,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "MAX7310"
+		(property "Value" "MAX7310ATE+"
 			(at 139.7 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22952,7 +22952,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TS5A21366"
+		(property "Value" "TS5A21366DCUR"
 			(at 200.406 225.044 0)
 			(show_name no)
 			(do_not_autoplace no)
