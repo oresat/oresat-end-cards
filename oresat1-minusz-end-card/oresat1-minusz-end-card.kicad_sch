@@ -6,8 +6,8 @@
 	(paper "B")
 	(title_block
 		(title "OreSat1 -Z End Card")
-		(date "2026-10-21")
-		(rev "v1.4")
+		(date "2026-12-01")
+		(rev "v1.5")
 		(company "Portland State Aerospace Society")
 	)
 	(lib_symbols
@@ -2626,6 +2626,136 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "oresat-misc:Test-Point-1mm-round"
+			(exclude_from_sim yes)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.0795)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "oresat-misc:TestPoint_Pad_D1.0mm"
+				(at 0 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "1mm round SMT test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Test-Point-1mm-round_1_0"
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 0)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "oresat-misc:tape-measure-antenna"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3339,7 +3469,7 @@
 		(at 104.14 39.37 0)
 		(effects
 			(font
-				(size 1.27 1.0795)
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
@@ -3350,7 +3480,7 @@
 		(at 104.14 34.29 0)
 		(effects
 			(font
-				(size 1.27 1.0795)
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
@@ -3463,7 +3593,7 @@
 		(at 104.14 29.21 0)
 		(effects
 			(font
-				(size 1.27 1.0795)
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
@@ -3570,6 +3700,12 @@
 		(uuid "474802cc-a735-4097-91d0-c23d4048b817")
 	)
 	(junction
+		(at 125.73 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "506f3f6e-aa45-4218-961d-118e799872fa")
+	)
+	(junction
 		(at 224.79 158.75)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3580,6 +3716,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5901915d-bf35-4cf6-b1c2-d297e938cd3e")
+	)
+	(junction
+		(at 125.73 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5a4454d8-6b7c-4bcb-833f-a9c287b38068")
 	)
 	(junction
 		(at 82.55 87.63)
@@ -3843,6 +3985,16 @@
 	)
 	(wire
 		(pts
+			(xy 125.73 78.74) (xy 137.16 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0efaee87-8556-48e3-981a-251740d3e077")
+	)
+	(wire
+		(pts
 			(xy 198.12 173.99) (xy 198.12 115.57)
 		)
 		(stroke
@@ -3893,7 +4045,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 76.2) (xy 137.16 76.2)
+			(xy 104.14 76.2) (xy 125.73 76.2)
 		)
 		(stroke
 			(width 0)
@@ -4173,7 +4325,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 100.33) (xy 92.71 104.14)
+			(xy 92.71 100.33) (xy 92.71 102.87)
 		)
 		(stroke
 			(width 0)
@@ -4303,7 +4455,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 78.74) (xy 137.16 78.74)
+			(xy 106.68 78.74) (xy 125.73 78.74)
 		)
 		(stroke
 			(width 0)
@@ -4650,6 +4802,16 @@
 			(type default)
 		)
 		(uuid "a94a5972-503b-45c0-946c-16f9dad2418f")
+	)
+	(wire
+		(pts
+			(xy 125.73 76.2) (xy 137.16 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aaa040f0-bb7a-46da-8072-5774d233d4a7")
 	)
 	(wire
 		(pts
@@ -5245,7 +5407,7 @@
 		(at 85.09 39.37 0)
 		(effects
 			(font
-				(size 0.889 0.889)
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
@@ -5255,7 +5417,7 @@
 		(at 85.09 110.49 0)
 		(effects
 			(font
-				(size 0.889 0.889)
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
@@ -5276,7 +5438,7 @@
 		(at 85.09 34.29 0)
 		(effects
 			(font
-				(size 0.889 0.889)
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
@@ -5286,7 +5448,7 @@
 		(at 85.09 125.73 0)
 		(effects
 			(font
-				(size 0.889 0.889)
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
@@ -5296,7 +5458,7 @@
 		(at 257.81 39.37 0)
 		(effects
 			(font
-				(size 1.778 1.778)
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
@@ -5317,7 +5479,7 @@
 		(at 87.63 54.61 0)
 		(effects
 			(font
-				(size 0.889 0.889)
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
@@ -5327,7 +5489,7 @@
 		(at 85.09 123.19 0)
 		(effects
 			(font
-				(size 0.889 0.889)
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
@@ -5358,7 +5520,7 @@
 		(at 85.09 115.57 0)
 		(effects
 			(font
-				(size 0.889 0.889)
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
@@ -5379,7 +5541,7 @@
 		(at 87.63 59.69 0)
 		(effects
 			(font
-				(size 0.889 0.889)
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
@@ -5389,7 +5551,7 @@
 		(at 85.09 29.21 0)
 		(effects
 			(font
-				(size 0.889 0.889)
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
@@ -5399,7 +5561,7 @@
 		(at 85.09 120.65 0)
 		(effects
 			(font
-				(size 0.889 0.889)
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
@@ -5442,7 +5604,7 @@
 		(at 87.63 64.77 0)
 		(effects
 			(font
-				(size 0.889 0.889)
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
@@ -5463,7 +5625,7 @@
 		(at 257.81 29.21 0)
 		(effects
 			(font
-				(size 1.778 1.778)
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
@@ -5494,7 +5656,7 @@
 		(at 257.81 34.29 0)
 		(effects
 			(font
-				(size 1.778 1.778)
+				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
@@ -5533,7 +5695,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "002b6882-b03b-456c-b2c7-d5c6ce0633ab")
-		(property "Reference" "#PWR4"
+		(property "Reference" "#PWR09"
 			(at 234.95 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -5593,7 +5755,7 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#PWR4")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -5601,7 +5763,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 92.71 104.14 0)
+		(at 92.71 102.87 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5611,8 +5773,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0417212b-8fa7-4eeb-aac5-d7561e8b3ddb")
-		(property "Reference" "#PWR1"
-			(at 92.71 110.49 0)
+		(property "Reference" "#PWR05"
+			(at 92.71 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5623,7 +5785,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 92.71 107.95 0)
+			(at 92.71 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5633,7 +5795,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 92.71 104.14 0)
+			(at 92.71 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5644,7 +5806,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 104.14 0)
+			(at 92.71 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5655,7 +5817,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 92.71 104.14 0)
+			(at 92.71 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5671,7 +5833,7 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#PWR1")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -5688,7 +5850,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "04f26d80-71e1-442b-adfd-710b559d0668")
-		(property "Reference" "#PWR0103"
+		(property "Reference" "#PWR07"
 			(at 224.79 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -5748,7 +5910,7 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#PWR0103")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -5998,7 +6160,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1b827fc4-fbeb-42f5-a970-be676277e1c1")
-		(property "Reference" "#PWR10"
+		(property "Reference" "#PWR01"
 			(at 68.58 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -6058,7 +6220,7 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#PWR10")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -6076,7 +6238,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "260e9ec0-e53e-4150-8fe3-eeadc7f379a1")
-		(property "Reference" "#PWR102"
+		(property "Reference" "#PWR08"
 			(at 227.33 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -6136,7 +6298,7 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#PWR102")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -6274,7 +6436,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "33374a46-e99a-4cb2-9f3f-96968006903a")
-		(property "Reference" "H107"
+		(property "Reference" "H7"
 			(at 318.77 252.7299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6332,7 +6494,7 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "H107")
+					(reference "H7")
 					(unit 1)
 				)
 			)
@@ -6499,7 +6661,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "56e55fe5-6326-4c84-8286-91f2c248340d")
-		(property "Reference" "#PWR8"
+		(property "Reference" "#PWR03"
 			(at 69.85 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -6559,7 +6721,7 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#PWR8")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -6651,7 +6813,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5c90face-2cf7-4516-8da5-668e82daf99d")
-		(property "Reference" "#PWR0102"
+		(property "Reference" "#PWR010"
 			(at 270.51 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -6711,7 +6873,7 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#PWR0102")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -6729,7 +6891,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "64128776-0d9a-447d-8032-1ed34a0e2f62")
-		(property "Reference" "H108"
+		(property "Reference" "H8"
 			(at 318.77 260.3499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6787,7 +6949,7 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "H108")
+					(reference "H8")
 					(unit 1)
 				)
 			)
@@ -6924,19 +7086,19 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "703a3cfb-55c7-4066-8a14-41282fa2f545")
-		(property "Reference" "CF1"
-			(at 279.4 22.86 0)
+		(property "Reference" "J10"
+			(at 284.48 24.638 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.778 1.5113)
+					(size 1.27 1.27)
 				)
 				(justify left bottom)
 			)
 		)
 		(property "Value" "M55-6001242R"
-			(at 279.4 25.4 0)
+			(at 277.876 26.924 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7065,7 +7227,7 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "CF1")
+					(reference "J10")
 					(unit 1)
 				)
 			)
@@ -7158,7 +7320,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "75c9f052-744c-481e-8ba4-486a506a047a")
-		(property "Reference" "H105"
+		(property "Reference" "H5"
 			(at 318.77 237.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7216,7 +7378,84 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "H105")
+					(reference "H5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "oresat-misc:Test-Point-1mm-round")
+		(at 125.73 78.74 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7f425d68-2dc8-422b-9643-30091b4b0903")
+		(property "Reference" "TP10"
+			(at 125.73 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+			)
+		)
+		(property "Value" "Test-Point"
+			(at 125.73 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "oresat-misc:TestPoint-0.75mm-th"
+			(at 125.73 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0.75 mm TH test point; good for scope probes and jumpers"
+			(at 125.73 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "03eb8374-80e4-4594-95aa-23ef8669aa67")
+		)
+		(instances
+			(project "oresat1-minusz-end-card"
+				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
+					(reference "TP10")
 					(unit 1)
 				)
 			)
@@ -7234,7 +7473,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "81017123-d4a2-4a96-b359-c1eebe7ec51f")
-		(property "Reference" "J2"
+		(property "Reference" "J4"
 			(at 123.19 153.9631 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7342,7 +7581,7 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "J2")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -7435,7 +7674,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8b1e05cd-a535-4227-b767-e561503a9609")
-		(property "Reference" "H104"
+		(property "Reference" "H4"
 			(at 298.45 260.3499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7493,7 +7732,7 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "H104")
+					(reference "H4")
 					(unit 1)
 				)
 			)
@@ -7511,7 +7750,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8c7dad28-974e-459d-b220-50be528749ce")
-		(property "Reference" "H103"
+		(property "Reference" "H3"
 			(at 298.45 252.7299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7569,7 +7808,7 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "H103")
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -7587,7 +7826,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8cfa437e-3fb0-4a7c-a01f-ccbd6b7f4e85")
-		(property "Reference" "J4"
+		(property "Reference" "J2"
 			(at 107.95 181.8005 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7647,7 +7886,7 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "J4")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -7665,7 +7904,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8e31a268-e191-45f2-ac91-951a9c84e4e4")
-		(property "Reference" "#PWR6"
+		(property "Reference" "#PWR014"
 			(at 285.75 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -7725,7 +7964,7 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#PWR6")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -7743,7 +7982,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "95897b61-3a58-49f4-a776-9ccd6034877b")
-		(property "Reference" "H106"
+		(property "Reference" "H6"
 			(at 318.77 245.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7801,7 +8040,7 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "H106")
+					(reference "H6")
 					(unit 1)
 				)
 			)
@@ -7819,7 +8058,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "95c0fb75-b87b-41fe-9172-c59e53ba578c")
-		(property "Reference" "H102"
+		(property "Reference" "H2"
 			(at 298.45 245.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7877,7 +8116,7 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "H102")
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -7971,7 +8210,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9f6bd369-14fe-495e-b138-73092277ca95")
-		(property "Reference" "J3"
+		(property "Reference" "J6"
 			(at 279.4 144.272 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8112,7 +8351,7 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "J3")
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -8129,7 +8368,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a5b818b5-0c38-4f83-b935-4580cdb02cc7")
-		(property "Reference" "CM3"
+		(property "Reference" "J9"
 			(at 74.93 220.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8237,7 +8476,84 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "CM3")
+					(reference "J9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "oresat-misc:Test-Point-1mm-round")
+		(at 125.73 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a7569066-6a43-475f-a264-0fc6fc618f82")
+		(property "Reference" "TP9"
+			(at 125.73 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+			)
+		)
+		(property "Value" "Test-Point"
+			(at 125.73 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "oresat-misc:TestPoint-0.75mm-th"
+			(at 125.73 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0.75 mm TH test point; good for scope probes and jumpers"
+			(at 125.73 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "70a2275e-6d29-486d-a720-65cb0ec34220")
+		)
+		(instances
+			(project "oresat1-minusz-end-card"
+				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
+					(reference "TP9")
 					(unit 1)
 				)
 			)
@@ -8255,7 +8571,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a7a4aa37-6c4b-4a1a-a853-96cd77f57974")
-		(property "Reference" "CM1"
+		(property "Reference" "J7"
 			(at 73.66 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8363,7 +8679,7 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "CM1")
+					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -8380,7 +8696,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aa6f66ad-6ce2-4ad8-9925-e2010b8be4e2")
-		(property "Reference" "#PWR9"
+		(property "Reference" "#PWR02"
 			(at 68.58 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -8440,7 +8756,7 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#PWR9")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -8458,7 +8774,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b0a81cea-8785-4a16-b9cc-e456d32fb82f")
-		(property "Reference" "#PWR2"
+		(property "Reference" "#PWR011"
 			(at 273.05 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -8518,7 +8834,7 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#PWR2")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -8655,7 +8971,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bde083cb-6379-4c44-821a-8af75d036ced")
-		(property "Reference" "#PWR0101"
+		(property "Reference" "#PWR04"
 			(at 92.71 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -8715,7 +9031,7 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#PWR0101")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -8733,7 +9049,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "be383882-c717-4f97-85ec-cdb047fd0a65")
-		(property "Reference" "J6"
+		(property "Reference" "J3"
 			(at 119.38 213.5505 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8793,7 +9109,7 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "J6")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -8811,7 +9127,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "beee21e3-71f5-4a3e-b0e6-e52fea90c6cb")
-		(property "Reference" "#PWR5"
+		(property "Reference" "#PWR012"
 			(at 276.86 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -8871,7 +9187,7 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#PWR5")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -9203,7 +9519,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "da64598d-27d3-425c-a2fb-4f263c6a47a1")
-		(property "Reference" "#PWR11"
+		(property "Reference" "#PWR06"
 			(at 120.65 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -9263,7 +9579,7 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#PWR11")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -9281,7 +9597,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e1b35f90-33d8-431a-b9fa-ec99019ac7dd")
-		(property "Reference" "CM2"
+		(property "Reference" "J8"
 			(at 73.66 189.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9389,7 +9705,7 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "CM2")
+					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -9407,7 +9723,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e394de40-29e5-4893-8789-20bd8b16f5bd")
-		(property "Reference" "#PWR7"
+		(property "Reference" "#PWR013"
 			(at 280.67 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -9467,7 +9783,7 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "#PWR7")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -9605,7 +9921,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ed05d34f-f90d-456a-b504-fa852d43713a")
-		(property "Reference" "H101"
+		(property "Reference" "H1"
 			(at 298.45 237.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9663,7 +9979,7 @@
 		(instances
 			(project "oresat1-minusz-end-card"
 				(path "/f7595184-4323-4ed9-b19e-5e32e3c6e76f"
-					(reference "H101")
+					(reference "H1")
 					(unit 1)
 				)
 			)

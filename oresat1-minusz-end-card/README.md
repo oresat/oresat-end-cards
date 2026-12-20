@@ -27,6 +27,7 @@ The OreSat1 -Z End Card fits in the very "bottom" slot (Slot #20?) in the OreSat
    - Deploying the monopole antennas
    - Switching C3-UART to any of the -Z solar modules
 
+
 ## Documentation Links
 
 - -Z End Card Git repository: <https://github.com/oresat/oresat-end-cards>
@@ -62,7 +63,7 @@ The OreSat1 -Z End Card fits in the very "bottom" slot (Slot #20?) in the OreSat
 
 - 4 layer board
 - Bounding box is 99.8 x 94.6 mm (3.93 x 3.72 in)
-- Board thickness is 1.59 mm (0.063 inch)
+- Board thickness is ~ 1.6 mm (~ 0.063 in)
 - **Important:** See Materials and Stack Up sections below
 
 ## Board Requirements
@@ -78,16 +79,16 @@ The OreSat1 -Z End Card fits in the very "bottom" slot (Slot #20?) in the OreSat
    - Drill Positional Tolerance: 0.051 mm (2.0 mil)
    - Drill Size tolerance: +/- 0.064 mm (2.5 mil)
 - Plated/Un-plated holes
-  - There are 16 un-plated (NPT) holes
-  - There are 434 plated through (PTH) holes
+  - There are 35 un-plated (NPT) holes
+  - There are 454 plated through (PTH) holes
   - PTH minimum diameter: 0.254 mm (10 mil)
   - PTH minimum annulus: 0.102 mm (4 mil) radius
 - Outline/Routing
   - Requires a 1.0 mm or smaller diameter routing bit
 - Slots
-  - There are two 1.0 mm plated slots.
+  - There are two 1.0 mm plated slots
 - Cutouts
-  - There is are two cutouts.
+  - There is one cutout
 - There are 3 fiducials on the top layer and 3 fiducials on the bottom layer.
 - Panel tabs ("mouse bites")
    - Card edges must be smooth; no mouse bites or other intrusions into the card outline.
@@ -106,16 +107,10 @@ The OreSat1 -Z End Card fits in the very "bottom" slot (Slot #20?) in the OreSat
 
 ## Stack Up
 
-| Layer         | Thickness           | Notes                                        |
-|---------------|---------------------|----------------------------------------------|
-| Top Copper    | 0.043 mm /  1.7 mil |  Layer 1 foil, 1 oz Cu after plating         |
-| prepreg       | 0.200 mm /  7.9 mil |  Prepreg - Isola FR408HR 2113                |
-| Layer 2       | 0.018 mm /  0.7 mil |  Layer 2 foil, 0.5 oz Cu                     |
-| Core          | 0.991 mm /   39 mil |  Core Isola FR408HR                          |
-| Layer 3       | 0.018 mm /  0.7 mil |  Layer 3 foil, 0.5 oz Cu                     |
-| prepreg       | 0.200 mm /  7.9 mil |  Prepreg - Isola FR408HR 2113                |
-| Bottom Copper | 0.043 mm /  1.7 mil |  Layer 4 foil, 1 oz copper after plating     |
-| **Total Stackup** | **1.588 mm / 62.5 mil** |                                      |
+This four layer stackup is equivalent to the OSH Park Four Layer stackup described:
+
+- [Text](https://docs.oshpark.com/services/four-layer/)
+- [Drawing](https://docs.oshpark.com/resources/four-layer-stackup.png)
 
 ## Array / Panel Information
 
@@ -167,7 +162,7 @@ The OreSat1 -Z End Card fits in the very "bottom" slot (Slot #20?) in the OreSat
 
 ## Component Specific Assembly Information
 
-- SMPM connectors (CM1 - CM3) should be hand-addedaccording to SOP (there is no solder paste for their footprints).
+- SMPM connectors (J7 - J9) should be hand-added according to SOP (there is no solder paste for their footprints).
 - Monopole antennas must be hand added according to the Antenna SOP.
 - Resistor R1 must be hand added according to the OreSat End Card Deployment Resistor Mounting SOP.
 - Press fit nuts HW1 - HW6 may be *carefully* added after SMT assembly is completed.
@@ -190,8 +185,8 @@ The OreSat1 -Z End Card fits in the very "bottom" slot (Slot #20?) in the OreSat
 
 | Filename                 | Notes                                            |
 | ------------------------ | ------------------------------------------------ |
-| PROJECT-NAME-B_Paste.gbr | RS274X file for top/front solder paste stencil   |
-| PROJECT-NAME-F_Paste.gbr | RS274X file for bottom/back solder paste stencil |
+| PROJECT-NAME-F_Paste.gbr | RS274X file for top/front solder paste stencil   |
+| PROJECT-NAME-B_Paste.gbr | RS274X file for bottom/back solder paste stencil |
 
 ### Mounting/Placement Location
 

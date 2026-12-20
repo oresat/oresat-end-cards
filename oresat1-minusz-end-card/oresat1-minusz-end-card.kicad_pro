@@ -53,8 +53,8 @@
           "45_degree_only": true,
           "border_display_style": 2,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 0.0,
-          "corner_smoothing": 0,
+          "corner_radius": 0.2,
+          "corner_smoothing": 2,
           "fill_mode": 0,
           "hatch_gap": 1.5,
           "hatch_orientation": 0.0,
@@ -63,10 +63,10 @@
           "hatch_thickness": 1.0,
           "min_clearance": 0.2,
           "min_island_area": 10.0,
-          "min_thickness": 0.25,
+          "min_thickness": 0.127,
           "pad_connection": 2,
-          "remove_islands": 0,
-          "thermal_relief_gap": 0.5,
+          "remove_islands": 1,
+          "thermal_relief_gap": 0.127,
           "thermal_relief_spoke_width": 0.5
         }
       },
@@ -367,7 +367,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "v1.4"
+      "sch_revision": "v1.5"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -389,19 +389,11 @@
   "erc": {
     "erc_exclusions": [
       [
-        "power_pin_not_driven|1638300|1816100|bf252968-005e-41e7-aec8-945924b690fb|00000000-0000-0000-0000-000000000000|/f7595184-4323-4ed9-b19e-5e32e3c6e76f/16362778-a030-42ff-8979-85b24be83d11|/f7595184-4323-4ed9-b19e-5e32e3c6e76f/16362778-a030-42ff-8979-85b24be83d11|",
+        "power_pin_not_driven|1752600|2108200|bf252968-005e-41e7-aec8-945924b690fb|00000000-0000-0000-0000-000000000000|/f7595184-4323-4ed9-b19e-5e32e3c6e76f/16362778-a030-42ff-8979-85b24be83d11|/f7595184-4323-4ed9-b19e-5e32e3c6e76f/16362778-a030-42ff-8979-85b24be83d11|",
         ""
       ],
       [
-        "power_pin_not_driven|2057400|1778000|bf252968-005e-41e7-aec8-945924b690fb|00000000-0000-0000-0000-000000000000|/f7595184-4323-4ed9-b19e-5e32e3c6e76f/16362778-a030-42ff-8979-85b24be83d11|/f7595184-4323-4ed9-b19e-5e32e3c6e76f/16362778-a030-42ff-8979-85b24be83d11|",
-        ""
-      ],
-      [
-        "power_pin_not_driven|2159000|1816100|dbcfecaa-90f5-4db5-97d8-a1c0eca2cd3a|00000000-0000-0000-0000-000000000000|/f7595184-4323-4ed9-b19e-5e32e3c6e76f/16362778-a030-42ff-8979-85b24be83d11|/f7595184-4323-4ed9-b19e-5e32e3c6e76f/16362778-a030-42ff-8979-85b24be83d11|",
-        ""
-      ],
-      [
-        "power_pin_not_driven|2578100|1778000|dbcfecaa-90f5-4db5-97d8-a1c0eca2cd3a|00000000-0000-0000-0000-000000000000|/f7595184-4323-4ed9-b19e-5e32e3c6e76f/16362778-a030-42ff-8979-85b24be83d11|/f7595184-4323-4ed9-b19e-5e32e3c6e76f/16362778-a030-42ff-8979-85b24be83d11|",
+        "power_pin_not_driven|2362200|2108200|dbcfecaa-90f5-4db5-97d8-a1c0eca2cd3a|00000000-0000-0000-0000-000000000000|/f7595184-4323-4ed9-b19e-5e32e3c6e76f/16362778-a030-42ff-8979-85b24be83d11|/f7595184-4323-4ed9-b19e-5e32e3c6e76f/16362778-a030-42ff-8979-85b24be83d11|",
         ""
       ]
     ],
@@ -894,7 +886,7 @@
         "uuid": "f7595184-4323-4ed9-b19e-5e32e3c6e76f"
       }
     ],
-    "used_designators": "#PWR80,C5,TP157-159",
+    "used_designators": "#FLG1-3,#PWR1-39,#PWR80,#PWR204,#PWR208,#PWR292,#VPD1-5,C1-8,C11,CF1,CM1-3,D1-6,FID1-6,H1-8,HW1-6,J1-6,PCB1,Q1-7,R1-50,R100-103,R118,TP1-10,TP157-159,U1-5",
     "variants": []
   },
   "sheets": [
